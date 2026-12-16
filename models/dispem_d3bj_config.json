@@ -1,0 +1,35 @@
+{
+  "model_name": "DispEM",
+  "version": "1.0.0",
+  "nn_pb_file": "DispEM_NN_final.pb",
+  "nn_pb_bytes": 14275560,
+  "nn_pb_sha256": "0978d020676b3d3482ea99d420f1caba2023648490fd71427c966c8b46d0dd50",
+  "type_map": [
+    "C",
+    "H",
+    "N",
+    "O"
+  ],
+  "nn_cutoff_A": 6.0,
+  "nn_smooth_cutoff_A": 0.5,
+  "reference_level": "VASP 6.4.2 PAW_PBE + Grimme PBE-D3(BJ) (ENCUT = 900 eV, EDIFF = 1e-7 eV; KSPACING <= 0.20 A^-1 on periodic crystal benchmarks)",
+  "mu_init_4elem_C_H_N_O_eV": {
+    "C": -145.7523604503361,
+    "H": -12.312211770766567,
+    "N": -262.31361733939707,
+    "O": -429.43091305316347
+  },
+  "analytical_d3bj": {
+    "mode": "smooth_tail",
+    "s6": 1.0,
+    "s8": 0.7875,
+    "a1": 0.4289,
+    "a2_bohr": 4.4407,
+    "r_on_A": 10.0,
+    "r_cut_A": 12.0,
+    "cn_on_A": 8.0,
+    "cn_cut_A": 10.0,
+    "skin_A": 1.5,
+    "zero_empirical_dispersion_params": true
+  }
+}

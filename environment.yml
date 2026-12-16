@@ -1,0 +1,11 @@
+name: dispem
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy>=1.24
+  - scipy>=1.10
+  - pip
+  - pip:
+      - ase>=3.22
+      - deepmd-kit>=2.2.0,<3.0

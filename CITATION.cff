@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the DispEM code, pretrained model weights, or benchmark datasets, please cite this repository."
+title: "DispEM: Code, Pretrained Weights, and Benchmark Datasets"
+type: software
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/bzhang0106-droid/DispEM"
+authors:
+  - family-names: Zhang
+    given-names: Bin
+keywords:
+  - energetic materials
+  - machine-learning interatomic potential
+  - intermolecular virial
+  - dispersion correction
+  - CL-20/TNT cocrystal
+  - molecular dynamics

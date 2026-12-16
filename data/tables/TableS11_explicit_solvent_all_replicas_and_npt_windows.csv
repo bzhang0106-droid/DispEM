@@ -1,0 +1,51 @@
+Solution Regime,Potential,Replica / Window,CL-20 N_Ac (3.5 Å),TNT N_Ac (3.5 Å),CL-20 N_Ac (3.0 Å),n_het,n_max,Q_pers,Mean P (bar)
+Supersaturated (65.6 wt%),DispEM,S1,6.09,7.00,8.14,5.19,6.80,0.000,+3.7
+Supersaturated (65.6 wt%),DispEM,S2,5.35,6.83,7.76,2.86,4.79,0.219,+303.8
+Supersaturated (65.6 wt%),DispEM,S3,5.74,6.16,8.37,3.38,3.19,0.232,+274.3
+Supersaturated (65.6 wt%),DispEM,S4,5.79,5.95,7.99,5.78,5.05,0.399,+420.4
+Supersaturated (65.6 wt%),DispEM,S5,5.22,6.16,7.60,2.57,4.12,0.231,−203.7
+Supersaturated (65.6 wt%),DispEM,S6,5.86,6.84,8.21,4.24,6.22,0.321,+241.6
+Supersaturated (65.6 wt%),EMFF,S1,10.56,6.62,11.55,2.58,3.89,0.055,−2564.3
+Supersaturated (65.6 wt%),EMFF,S2,10.35,7.13,11.39,2.25,4.11,0.119,−2291.4
+Supersaturated (65.6 wt%),EMFF,S3,10.62,6.33,11.78,2.95,4.53,0.028,−2234.3
+Supersaturated (65.6 wt%),EMFF,S4,10.23,6.21,11.37,3.10,5.70,0.000,−2662.9
+Supersaturated (65.6 wt%),EMFF,S5,10.83,5.95,12.21,1.47,4.84,0.044,−2803.1
+Supersaturated (65.6 wt%),EMFF,S6,10.05,7.13,11.02,3.13,4.35,0.069,−3297.9
+Moderate (48.8 wt%),DispEM,M1,6.47,6.40,9.62,2.00,3.13,0.473,+301.7
+Moderate (48.8 wt%),DispEM,M2,7.01,7.77,10.55,1.20,2.20,0.000,−161.9
+Moderate (48.8 wt%),DispEM,M3,8.22,8.01,11.89,0.96,1.82,0.000,+312.3
+Moderate (48.8 wt%),DispEM,M4,7.64,7.03,11.29,1.93,2.95,0.000,−90.4
+Moderate (48.8 wt%),DispEM,M5,7.64,7.82,11.61,0.59,2.57,0.025,−206.0
+Moderate (48.8 wt%),DispEM,M6,7.08,8.18,10.72,1.06,2.06,0.030,+91.9
+Moderate (48.8 wt%),EMFF,M1,13.09,8.33,14.80,0.03,2.01,0.000,−3515.5
+Moderate (48.8 wt%),EMFF,M2,10.80,7.82,12.34,2.92,3.92,0.000,−4135.3
+Moderate (48.8 wt%),EMFF,M3,11.92,7.92,13.69,1.99,2.99,0.429,−3016.0
+Moderate (48.8 wt%),EMFF,M4,12.30,6.58,14.02,0.28,2.21,0.000,−3191.5
+Moderate (48.8 wt%),EMFF,M5,12.00,7.32,14.20,0.00,2.00,0.000,−2281.2
+Moderate (48.8 wt%),EMFF,M6,12.85,7.20,14.26,0.68,2.67,0.000,−2623.2
+Double-size box (65.6 wt%),DispEM,L1,5.18,6.87,7.65,4.04,6.04,0.045,−139.0
+Double-size box (65.6 wt%),DispEM,L2,5.68,6.27,8.07,8.71,10.50,0.123,+210.5
+Double-size box (65.6 wt%),DispEM,L3,4.83,6.79,7.13,4.00,8.63,0.148,−191.0
+Double-size box (65.6 wt%),EMFF,L1,10.38,6.68,11.33,5.76,10.82,0.105,−981.3
+Double-size box (65.6 wt%),EMFF,L2,9.76,5.34,10.85,9.85,9.31,0.348,−2002.6
+Double-size box (65.6 wt%),EMFF,L3,10.28,6.55,11.34,4.41,7.35,0.000,−3014.8
+"Supersaturated (1 bar, 1.269 g/cm³)",DispEM,S1 (1 bar),6.03,7.39,8.64,2.78,4.55,0.000,+681.3
+"Supersaturated (1 bar, 1.269 g/cm³)",DispEM,S3 (1 bar),6.78,7.12,9.39,4.00,6.36,0.160,+1052.9
+"Supersaturated (1 bar, 1.269 g/cm³)",DispEM,S6 (1 bar),6.07,7.11,8.53,3.46,5.27,0.269,+839.5
+Supersaturated (65.6 wt%),MACE-OFF23(M),S1,8.00,5.01,9.86,4.91,6.26,0.185,+1066.5
+Supersaturated (65.6 wt%),MACE-OFF23(M),S2,7.17,5.64,8.57,3.54,5.36,0.229,+1398.6
+Supersaturated (65.6 wt%),MACE-OFF23(M),S3,7.94,4.96,9.90,4.73,5.95,0.188,+1027.4
+Supersaturated (65.6 wt%),MACE-OFF23(M),S4,8.55,5.45,10.30,4.02,5.04,0.227,+1179.8
+Supersaturated (65.6 wt%),MACE-OFF23(M),S5,7.29,4.57,9.30,2.17,5.00,0.105,+684.9
+Supersaturated (65.6 wt%),MACE-OFF23(M),S6,7.94,5.43,9.64,3.69,4.84,0.316,+1202.1
+"Supersaturated (65.6 wt%, matched)",EMFF (matched),S1,10.07,7.40,11.40,2.36,3.08,0.042,−2864.0
+"Supersaturated (65.6 wt%, matched)",EMFF (matched),S2,10.61,5.88,11.76,2.51,6.97,0.250,−2730.0
+"Supersaturated (65.6 wt%, matched)",EMFF (matched),S3,10.46,6.08,11.71,3.95,3.95,0.023,−2523.0
+"Supersaturated (65.6 wt%, 100 ps NPT)",DispEM (NPT),0–30 ps (eq.),5.37,5.97,7.82,4.16,5.44,0.016,−64.7
+"Supersaturated (65.6 wt%, 100 ps NPT)",DispEM (NPT),30–65 ps,5.66,6.55,8.23,4.45,6.17,0.046,+29.9
+"Supersaturated (65.6 wt%, 100 ps NPT)",DispEM (NPT),65–100 ps,6.11,6.67,8.62,4.97,7.31,0.066,+100.1
+"Supersaturated (65.6 wt%, 100 ps NPT)",DispEM (NPT),30–100 ps (full),5.88,6.61,8.43,4.71,6.74,0.056,+64.6
+"Moderate (48.8 wt%, 100 ps NPT)",DispEM (NPT),0–30 ps (eq.),7.18,7.09,10.39,1.18,2.20,0.000,−107.9
+"Moderate (48.8 wt%, 100 ps NPT)",DispEM (NPT),30–65 ps,8.71,8.94,12.21,1.00,2.90,0.000,−31.1
+"Moderate (48.8 wt%, 100 ps NPT)",DispEM (NPT),65–100 ps,9.44,8.49,13.04,1.00,3.00,0.000,−46.3
+"Moderate (48.8 wt%, 100 ps NPT)",DispEM (NPT),30–100 ps (full),9.07,8.71,12.63,1.00,2.95,0.000,−39.1

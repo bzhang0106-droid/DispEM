@@ -1,0 +1,25 @@
+panel,observable,protocol,mean,sem,window,sup_Nac,mod_Nac,sup_nhet,regime,channel,median_t_ps,n_events,Nac,nhet,P_kbar
+a,N_ac_cl20,EMFF,10.439,0.116,,,,,,,,,,,
+a,N_ac_cl20,EMFF_m,10.378,0.162,,,,,,,,,,,
+a,N_ac_cl20,MACE,7.815,0.209,,,,,,,,,,,
+a,N_ac_cl20,DispEM,5.675,0.134,,,,,,,,,,,
+a,N_ac_tnt,EMFF,6.56,0.2,,,,,,,,,,,
+a,N_ac_tnt,EMFF_m,6.453,0.477,,,,,,,,,,,
+a,N_ac_tnt,MACE,5.178,0.164,,,,,,,,,,,
+a,N_ac_tnt,DispEM,6.49,0.183,,,,,,,,,,,
+a,n_het,EMFF,2.579,0.261,,,,,,,,,,,
+a,n_het,EMFF_m,2.941,0.507,,,,,,,,,,,
+a,n_het,MACE,3.844,0.403,,,,,,,,,,,
+a,n_het,DispEM,4.001,0.529,,,,,,,,,,,
+b,,,,,NVT_2_22ps,5.675,7.346,4.001,,,,,,,
+b,,,,,0-30 ps (eq.),5.37,7.18,4.16,,,,,,,
+b,,,,,30-65 ps (early prod.),5.66,8.71,4.45,,,,,,,
+b,,,,,65-100 ps (late prod.),6.11,9.44,4.97,,,,,,,
+c,,,,,,,,,DispEM_65.6wt,hetero_contact,0.52,184,,,
+c,,,,,,,,,DispEM_65.6wt,hetero_aligned,0.12,114,,,
+c,,,,,,,,,DispEM_65.6wt,homo_contact,0.4,150,,,
+c,,,,,,,,,DispEM_48.8wt,hetero_contact,0.54,54,,,
+c,,,,,,,,,EMFF_65.6wt,hetero_contact,0.34,191,,,
+d,,,,,,,,,MACE_65.6wt,,,,7.815,3.844,1.093
+d,,,,,,,,,EMFF_matched_x0,,,,10.378,2.941,-2.706
+d,,,,,,,,,DispEM_100ps_NPT,,,,5.88,4.71,0.065

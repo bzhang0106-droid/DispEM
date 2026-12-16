@@ -1,0 +1,8 @@
+Condensed System,Window (Frames),5-Fr. ρ (g/cm³),DFT P_tot (kbar),DFT P_mol ± 95% CI (kbar),ΔP_mol ± SEM (kbar),Force RMSE (eV/Å)
+ε-CL-20 crystal,44–100 ps (5),1.9081,−5.16,+0.80 ± 1.74,−1.02 ± 0.08,0.1766
+TNT crystal,44–100 ps (5),1.5027,−6.52,−0.27 ± 1.27,+0.42 ± 0.21,0.1539
+CL-20/TNT cocrystal (aniso.),44–100 ps (5),1.7161,−2.13,−0.05 ± 0.82,+0.09 ± 0.17,0.1618
+Liquid acetone (17 mol),44–100 ps (5),0.6835,−2.19,+0.02 ± 0.36,−0.37 ± 0.18,0.1341
+Liquid acetone (33 mol),44–100 ps (5),0.6876,−0.74,+0.22 ± 0.57,−0.16 ± 0.16,0.1373
+Moderate solution (48.8 wt%),44–100 ps (5),1.1421,+0.68,+3.78 ± 1.03,−3.57 ± 0.16,0.1863
+Supersaturated solution (65.6 wt%),44–100 ps (5),1.2651,−1.03,+2.48 ± 2.17,−2.59 ± 0.30,0.1994

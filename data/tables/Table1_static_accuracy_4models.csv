@@ -1,0 +1,14 @@
+Benchmark Suite,Metric,DispEM,EMFF,MACE-OFF23(M),ReaxFF-lg
+Strained neat crystals,Force RMSE (eV/Å),0.1146,0.2355,0.6580,4.9917
+Strained neat crystals,Intermol. P RMSE (kbar),0.21,16.89,3.54,16.50
+Holdout Set A,Energy RMSE (meV/atom),17.03,51.70,6.02,54.74
+Holdout Set A,Force RMSE (eV/Å),0.1643,0.2402,0.6341,4.7587
+Holdout Set A,Intermol. P RMSE (kbar),3.40,8.22,4.46,20.06
+25 CHNO crystals,Centered E RMSE (meV/atom),0.79,2.10,3.74,43.64
+25 CHNO crystals,Force RMSE (eV/Å),0.2432,0.3277,0.6792,5.2195
+25 CHNO crystals,Total P RMSE (kbar),6.24,21.80,58.95,592.37
+Expanded test set,Force RMSE (eV/Å),0.2561,0.3554,0.6623,5.0717
+CL-20/TNT solute dimers,Interaction E MAE (eV),0.1109,0.4092,0.0886,0.3925
+Acetone–CL-20 dimers,Interaction E MAE (eV),0.0373,0.0889,0.0542,0.6166
+Crystal nitro-torsion barriers,Barrier height MAE (eV),0.6845,1.3448,0.2697,0.4479
+"Condensed liquids, COM",Molecular-COM force R²,0.828,0.372,0.944,0.622

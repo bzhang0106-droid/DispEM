@@ -1,0 +1,12 @@
+panel,regime,weight_pct,channel_class
+c,300 K NPT,17.5,virial
+c,Torsion pairs,16.5,pair
+c,Acetone,10.08,virial
+c,9 core cryst.,10.08,virial
+c,Target cryst.,8.64,virial
+c,Covalent walls,8.0,pair
+c,Solutions,7.92,virial
+c,COD cryst.,5.76,virial
+c,Cage pairs,5.5,pair
+c,Motifs,5.5,virial
+c,Torsion fr.,4.5,ef

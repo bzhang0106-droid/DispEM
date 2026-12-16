@@ -1,0 +1,15 @@
+System / Benchmark,Evaluation Protocol,P_tot / ΔP_tot (kbar),P_intra / ΔP_intra (kbar),P_mol / ΔP_mol (kbar),Atomic F (eV/Å),Density ρ (g/cm³)
+25 CHNO crystals (DispEM),161 fr RMSE (bias vs DFT),6.24 (+2.06),6.00 (+2.03),6.28 (+0.03),0.2432,—
+25 CHNO crystals (EMFF),161 fr RMSE (bias vs DFT),21.80 (+15.43),12.57 (+7.18),14.28 (+8.25),0.3277,—
+25 CHNO crystals (MACE-OFF23(M)),161 fr RMSE (bias vs DFT),58.95 (−58.73),55.76 (−55.51),4.46 (−3.22),0.6792,—
+ReaxFF-lg: ε-CL-20 (Exp. CIF cell),CIF single-point,+727.02,+739.77,−12.75,5.88 (COM 0.16),2.0350
+ReaxFF-lg: ε-CL-20 (Exp. CIF cell),Atom minimize,+65.33,+72.79,−7.46,0.95 (COM 0.14),2.0350
+ReaxFF-lg: ε-CL-20 (Exp. CIF cell),Box/relax min.,−1.10,+7.41,−8.51,0.64 (COM 0.16),2.0298
+ReaxFF-lg: m-TNT (Exp. CIF cell),CIF single-point,+506.01,+518.13,−12.12,3.94 (COM 0.14),1.7130
+ReaxFF-lg: m-TNT (Exp. CIF cell),Atom minimize,−6.21,+4.60,−10.81,0.15 (COM 0.12),1.7130
+ReaxFF-lg: m-TNT (Exp. CIF cell),Box/relax min.,−1.85,+8.22,−10.08,0.93 (COM 0.14),1.7127
+ReaxFF-lg: CL-20/TNT cocrystal (Exp. CIF cell),CIF single-point,+647.63,+656.85,−9.22,5.10 (COM 0.06),1.9105
+ReaxFF-lg: CL-20/TNT cocrystal (Exp. CIF cell),Atom minimize,+34.93,+39.30,−4.37,1.07 (COM 0.25),1.9105
+ReaxFF-lg: CL-20/TNT cocrystal (Exp. CIF cell),Box/relax min.,−0.84,+4.99,−5.84,0.72 (COM 0.22),1.9100
+ReaxFF-lg: Liquid Acetone (300 K),CIF single-point,+98.65,+101.25,−2.60,3.76 (COM 0.09),0.6689
+ReaxFF-lg: Liquid Acetone (300 K),Atom minimize,−12.66,−9.94,−2.72,0.41 (COM 0.07),0.6689

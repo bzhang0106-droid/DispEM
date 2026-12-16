@@ -1,0 +1,21 @@
+panel,motif,model,MAE_eV,median_dE,system,P_intra_SP,P_mol_SP,P_tot_min,P_tot_boxrelax,suite,EMFF_R2,EMFF_RMSE,DispEM_R2,DispEM_RMSE,MACE_R2,MACE_RMSE,ReaxFF_R2,ReaxFF_RMSE
+a,CL-20–TNT face-to-face,EMFF,0.7366,-0.7515,,,,,,,,,,,,,,
+a,CL-20–TNT face-to-face,DispEM,0.1515,-0.1494,,,,,,,,,,,,,,
+a,CL-20–TNT face-to-face,MACE,0.0514,0.0573,,,,,,,,,,,,,,
+a,CL-20–TNT other motifs,EMFF,0.2046,-0.1161,,,,,,,,,,,,,,
+a,CL-20–TNT other motifs,DispEM,0.0852,0.0793,,,,,,,,,,,,,,
+a,CL-20–TNT other motifs,MACE,0.0881,0.0691,,,,,,,,,,,,,,
+a,CL-20–CL-20 homodimers,EMFF,0.4245,0.108,,,,,,,,,,,,,,
+a,CL-20–CL-20 homodimers,DispEM,0.1028,-0.1351,,,,,,,,,,,,,,
+a,CL-20–CL-20 homodimers,MACE,0.1869,0.1956,,,,,,,,,,,,,,
+a,TNT–TNT homodimers,EMFF,0.3076,-0.2748,,,,,,,,,,,,,,
+a,TNT–TNT homodimers,DispEM,0.1069,0.1013,,,,,,,,,,,,,,
+a,TNT–TNT homodimers,MACE,0.0443,0.0471,,,,,,,,,,,,,,
+c,,,,,ε-CL-20,739.77,-12.75,65.33,-1.1,,,,,,,,,
+c,,,,,TNT,518.13,-12.12,-6.21,-1.85,,,,,,,,,
+c,,,,,CL-20/TNT,656.85,-9.22,34.93,-0.84,,,,,,,,,
+d,,,,,,,,,,Condensed liquids,0.3725,0.2134,0.8283,0.1116,0.9438,0.0638,0.6221,0.1656
+d,,,,,,,,,,Holdout A liq.,0.2748,0.2606,0.7541,0.1517,0.8976,0.0979,0.6906,0.1702
+d,,,,,,,,,,Expanded liq.,0.3497,0.2613,0.7954,0.1466,0.8998,0.1026,-3.9508,0.721
+d,,,,,,,,,,300 K acetone,-0.2222,0.1776,0.6835,0.0904,0.8485,0.0508,-0.555,0.1626
+d,,,,,,,,,,Held-out cond.,-0.4495,0.265,0.63,0.1339,0.8425,0.0874,0.3899,0.1719

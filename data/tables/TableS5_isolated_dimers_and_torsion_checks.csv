@@ -1,0 +1,29 @@
+Benchmark Suite,Subgroup / Motif,Pairs,DispEM (eV),EMFF (eV),MACE-OFF23(M) (eV),ReaxFF-lg (eV)
+CL-20/TNT solute dimers,All solute dimers,24,0.1109,0.4092,0.0886,0.3925
+CL-20/TNT solute dimers,CL-20–TNT heterodimers,13,0.1158,0.4501,0.0712,0.4343
+CL-20/TNT solute dimers,CL-20–CL-20 homodimers,5,0.1028,0.4245,0.1869,0.4266
+CL-20/TNT solute dimers,TNT–TNT homodimers,6,0.1069,0.3076,0.0443,0.2736
+Acetone–solute dimers,All 32 pairs,32,0.1193,0.1821,0.0425,0.4735
+Acetone–CL-20 dimers,All 16 pairs,16,0.0373,0.0889,0.0542,0.6166
+Acetone–CL-20 dimers,C=O···H–C cage motif,7,0.0455,0.0707,0.0598,0.5754
+Acetone–CL-20 dimers,C=O···NO2 dipole motif,7,0.0221,0.0620,0.0451,0.6028
+Acetone–CL-20 dimers,300 K solution contacts,2,0.0637,0.2476,0.0650,0.8087
+Acetone–TNT dimers,All 16 pairs,16,0.2008,0.2749,0.0312,0.3304
+Acetone–TNT dimers,C=O···H–C ring motif,7,0.0334,0.0390,0.0516,0.2389
+Acetone–TNT dimers,C=O···π face-on motif,7,0.4124,0.5646,0.0186,0.4133
+Acetone–TNT dimers,300 K solution contacts,2,0.0468,0.0880,0.0017,0.3608
+Four-solvent dimers,All 4 solvents (ORCA),12,0.2115,0.2574,0.0296,—
+Four-solvent dimers,Acetonitrile,3,0.1218,0.0836,0.0245,—
+Four-solvent dimers,Ethanol,3,0.0609,0.1468,0.0393,—
+Four-solvent dimers,Ethyl acetate,3,0.0883,0.0220,0.0253,—
+Four-solvent dimers,n-Heptane,3,0.5749,0.7772,0.0293,—
+Solvent development set,Acetonitrile,4,0.1015,0.0990,—,—
+Solvent development set,Ethanol,4,0.0656,0.1852,—,—
+Solvent development set,Ethyl acetate,3,0.0925,0.0717,—,—
+Solvent development set,n-Heptane,3,0.6765,0.8628,—,—
+COD molecular dimers,All 6 crystal contacts,6,0.0272,0.0954,—,—
+Crystal nitro torsion,Held-out 4-crystal barriers,4,0.6845,1.3448,0.2697,0.4479
+Same-cell high-angle torsion,CL-20/TNT mid vs eq. (456 at),1,2.1397,3.6917,—,—
+Same-cell high-angle torsion,CL-20/TNT high vs eq. (456 at),1,3.2031,7.5166,—,—
+Same-cell high-angle torsion,CL-20/TNT high vs mid (456 at),1,1.0634,3.8248,—,—
+Same-cell high-angle torsion,ε-CL-20 high vs eq. (288 at),1,1.0495,2.6749,—,—

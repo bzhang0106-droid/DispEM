@@ -1,0 +1,7 @@
+Model / Code,File & SHA-256 (prefix),Reference Level / Potential,"Energy Offset μ (C, H, N, O; eV) / Protocol",Software Version
+DispEM,DispEM_NN_final.pb (0978d020676b),VASP 6.4.2 PAW_PBE + PBE-D3(BJ) (D3 tail 10–12 Å),"(−145.76, −12.31, −262.34, −429.41)",DeePMD-kit 2.2 + analytical D3(BJ)
+EMFF,"Published EMFF (Wen et al., 2025)",CP2K PBE-D3 / DZVP-MOLOPT-SR-GTH,"(−145.74, −12.29, −262.37, −429.42)",DeePMD-kit 2.2
+MACE-OFF23(M),MACE-OFF23_medium.model (4842c52ad210),ωB97M-D3(BJ) / def2-TZVPPD (organic dimers/mol),"(−1028.68, −12.61, −1482.60, −2041.50)","mace-torch 0.3.16, PyTorch 2.6 (CPU/CUDA)"
+ReaxFF-lg,ffield.reax.lg (ea8a58429972),"ReaxFF-lg (lgvdw yes, QEq)","(0.94, 1.39, 5.46, 1.42)",LAMMPS ReaxFF-lg
+Periodic DFT,"PAW_PBE (C, H, N, O)","VASP 6.4.2 PBE-D3(BJ), ENCUT = 900 eV, EDIFF = 10⁻⁷ eV",Zero Pulay; KSPACING ≤ 0.20 Å⁻¹ (crystals),VASP 6.4.2
+Isolated Dimer DFT,def2-TZVPP / RI-J,"ORCA 6.0.0 PBE-D3(BJ)/def2-TZVPP, TightSCF, DefGrid3, no-CP",Interaction energy E_AB − E_A − E_B,ORCA 6.0.0

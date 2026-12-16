@@ -1,0 +1,13 @@
+replica,regime,tot_Ac_H35,cos_gt0,n_max,Q_pers
+S1,Supersaturated_65.6wt,13.097,0.3221,6.802,0.0
+S2,Supersaturated_65.6wt,12.176,0.5941,4.787,0.219
+S3,Supersaturated_65.6wt,11.905,0.5289,3.188,0.2318
+S4,Supersaturated_65.6wt,11.74,0.5537,5.047,0.3994
+S5,Supersaturated_65.6wt,11.382,0.5454,4.121,0.2308
+S6,Supersaturated_65.6wt,12.695,0.654,6.216,0.3214
+M1,Moderate_48.8wt,12.872,0.6335,3.135,0.473
+M2,Moderate_48.8wt,14.783,0.3983,2.196,0.0
+M3,Moderate_48.8wt,16.231,0.2362,1.823,0.0
+M4,Moderate_48.8wt,14.669,0.1565,2.95,0.0
+M5,Moderate_48.8wt,15.465,0.6566,2.571,0.025
+M6,Moderate_48.8wt,15.267,0.5955,2.06,0.03

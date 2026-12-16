@@ -1,0 +1,17 @@
+Verification Category,System / Protocol,Timestep / Cutoff,Primary Metric,Secondary Metric,Reference / Ratio
+25 ps NVE,"CL-20/TNT cocrystal (456 at, 25 ps)",dt = 0.25 fs,RMS ΔH = 0.00173 meV/atom,Drift = 3.27 × 10⁻⁵ meV/atom/ps,Peak = 0.00786 meV/atom
+25 ps NVE,"Liquid acetone (170 at, 25 ps)",dt = 0.25 fs,RMS ΔH = 0.00434 meV/atom,Drift = 2.26 × 10⁻⁵ meV/atom/ps,Peak = 0.01817 meV/atom
+O(Δt²) scaling,"Liquid acetone (170 at, 1 ps)",dt = 0.125 fs,RMS ΔH = 0.00107 meV/atom,Peak = 0.00359 meV/atom,Ratio (vs 0.25) = 0.2474
+O(Δt²) scaling,"Liquid acetone (170 at, 1 ps)",dt = 0.250 fs,RMS ΔH = 0.00433 meV/atom,Peak = 0.01163 meV/atom,Ratio (vs 0.50) = 0.2489
+O(Δt²) scaling,"Liquid acetone (170 at, 1 ps)",dt = 0.500 fs,RMS ΔH = 0.01739 meV/atom,Peak = 0.04311 meV/atom,Ref. (2× dt)
+Finite difference,DispEM analytical F & W (3 runs),δ = 10⁻⁴ Å / 10⁻⁵,max |ΔF| = 2.74–8.40 × 10⁻⁷ eV/Å,|ΔTr(W)| = 1.99 × 10⁻⁴ eV,All ≤ 1.0 × 10⁻⁶ eV/Å
+Paired controls,"Supersaturated (6 pairs, S1–S6)",L = 17.630 Å (dt = 0.25 fs),Velocity hash: 6/6 match,RMS pre-relax shift = 1.63 Å,F_max ≤ 0.050 eV/Å
+Paired controls,"Moderate (6 pairs, M1–M6)",L = 16.150 Å (dt = 0.25 fs),Velocity hash: 6/6 match,RMS pre-relax shift = 1.46 Å,F_max ≤ 0.027 eV/Å
+Paired controls,"Double-size box (3 pairs, L1–L3)",L = 22.212 Å (dt = 0.25 fs),Velocity hash: 3/3 match,RMS pre-relax shift = 1.71 Å,F_max ≤ 0.028 eV/Å
+k-mesh check,5 crystals (0.15 vs 0.20 Å⁻¹),KSPACING ≤ 0.20 Å⁻¹,|ΔP_mol| ≤ 0.0013 kbar,|ΔE| ≤ 0.0009 meV/at,dF ≤ 3.3 × 10⁻⁶ eV/Å
+k-mesh check,3 large boxes (2×2×2 vs Γ),170–468 atoms,|ΔP_mol| ≤ 0.094 kbar,|ΔE| ≤ 0.11 meV/at,dF ≤ 3.5 × 10⁻³ eV/Å
+D3 periodic sum,Liquid acetone (17 & 33 mol),10–12 Å vs 50.2 Å,|ΔP_D3| ≤ 1.39 bar,max F_D3 ≤ 1.8 × 10⁻⁵ eV/Å,Full periodic images
+Data independence,35 NPT + 43 held-out frames,78 total frames,0/78 hash overlap,35 post-freeze NPT runs,Zero coordinate overlap
+MD throughput,DispEM (170–936 atoms),0.25 fs (1× RTX 4090),13.59–57.33 ms/step,0.38–1.59 ns/day,1.0× ref. (binary64)
+MD throughput,MACE-OFF23(M) (288–468 atoms),0.25–0.50 fs (1× RTX 4090),207.61–351.57 ms/step,0.07–0.20 ns/day,10.7–12.6× slower/step
+MD throughput,Matched 468-at 65.6 wt% sol.,0.25 fs (1× RTX 4090),DispEM 27.38 ms/step,MACE 324.83 ms/step,11.86× speedup/step

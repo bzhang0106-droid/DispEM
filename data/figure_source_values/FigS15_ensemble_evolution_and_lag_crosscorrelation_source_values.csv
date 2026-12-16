@@ -1,0 +1,8 @@
+panel,channel,value
+a,n_max_sup_mean,5.027
+b,n_het_dispem_mean,4.0
+c,cos_gt0_sup_mean,0.533
+d,desolv_cl20_vs_nhet_mean,0.1526
+d,desolv_tnt_vs_nhet_mean,0.1363
+d,nmax_vs_cos_gt0_mean,0.1487
+d,nmax_vs_Qpers_mean,0.1352

@@ -1,0 +1,18 @@
+Dataset Split / Sampling Regime,Supervision Channels,Frame / Pair Count,Sampling Weight (%)
+Total unique DFT training frames,"E, F (100% of frames)",529,100.00
+Total-virial supervised frames,W_tot (|P_eq| ≤ 25 kbar),367,—
+Intermolecular-virial supervised frames,W_mol (|P_mol| ≤ 30 kbar),452,—
+Same-cell energy-difference pairs,"ΔE_pair (44 torsion, 21 cage, 33 wall)",98,—
+Internal validation set (total),"Crystals, 300 K MD, motifs, covalent",34,—
+Strict deduplication hash exclusion pool,Zero overlap with held-out test sets,1476,—
+Regime: 300 K condensed NPT snapshots (intermol. virial),"E, F, W_tot, W_mol",28,17.50
+Regime: Same-cell energy-difference pairs (torsion/cage/wall),"E, F, ΔE_pair",98 pairs,16.50
+Regime: Neat liquid acetone configurations,"E, F, W_tot, W_mol",36,10.08
+Regime: 9 core CHNO energetic crystals (dense k-mesh),"E, F, W_tot, W_mol",298,10.08
+"Regime: Target crystals (ε-CL-20, TNT, CL-20/TNT)","E, F, W_tot, W_mol",32,8.64
+Regime: CL-20 covalent-wall stretch/quench probes,"E, F, ΔE_pair",21,8.00
+Regime: CL-20/TNT/acetone solution mixtures,"E, F, W_tot, W_mol",27,7.92
+Regime: In-domain COD CHNO crystal training frames,"E, F, W_tot, W_mol",16,5.76
+Regime: Short-range cage-repulsion probes,"E, F, ΔE_pair",23,5.50
+Regime: Elementary intermolecular contact motifs,"E, F, W_tot, W_mol",16,5.50
+Regime: Isolated & crystal nitro-torsion frames,"E, F",32,4.50

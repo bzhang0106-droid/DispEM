@@ -1,0 +1,97 @@
+panel,suite,model,P_mol_RMSE_kbar,EMFF_Ptot,EMFF_Pmol,woWmol_Ptot,woWmol_Pmol,Control_Pmol,DispEM_Ptot,DispEM_Pmol,benchmark,EMFF,DispEM,MACE,ReaxFF,d_heavy_min_A,E_int_kcal_mol
+a,Strained,DispEM,0.211,,,,,,,,,,,,,,
+a,Strained,MACE-OFF23(M),3.536,,,,,,,,,,,,,,
+a,Strained,EMFF,16.889,,,,,,,,,,,,,,
+a,Strained,ReaxFF-lg,16.499,,,,,,,,,,,,,,
+a,Holdout A,DispEM,3.404,,,,,,,,,,,,,,
+a,Holdout A,MACE-OFF23(M),4.457,,,,,,,,,,,,,,
+a,Holdout A,EMFF,8.219,,,,,,,,,,,,,,
+a,Holdout A,ReaxFF-lg,20.059,,,,,,,,,,,,,,
+a,25 Cryst.,DispEM,6.282,,,,,,,,,,,,,,
+a,25 Cryst.,MACE-OFF23(M),4.456,,,,,,,,,,,,,,
+a,25 Cryst.,EMFF,14.282,,,,,,,,,,,,,,
+a,25 Cryst.,ReaxFF-lg,57.791,,,,,,,,,,,,,,
+a,Expanded,DispEM,8.645,,,,,,,,,,,,,,
+a,Expanded,MACE-OFF23(M),5.666,,,,,,,,,,,,,,
+a,Expanded,EMFF,15.662,,,,,,,,,,,,,,
+a,Expanded,ReaxFF-lg,61.908,,,,,,,,,,,,,,
+b,Strained,,,20.866,16.889,0.386,5.568,0.267,0.404,0.211,,,,,,,
+b,Liq./sol.,,,4.96,5.583,2.194,3.971,0.664,1.15,0.167,,,,,,,
+b,300 K NPT,,,8.579,6.7,1.41,1.967,1.084,1.633,0.67,,,,,,,
+c,,,,,,,,,,,4-crystal nitro torsions,1.3448,0.6845,0.2697,0.4479,,
+c,,,,,,,,,,,Four-solvent dimers,0.2574,0.2115,0.0296,,,
+c,,,,,,,,,,,Acetone– CL-20,0.0889,0.0373,0.0542,0.6166,,
+c,,,,,,,,,,,CL-20–TNT dimers,0.4501,0.1158,0.0712,0.4343,,
+c,,,,,,,,,,,All solute dimers,0.4092,0.1109,0.0886,0.3925,,
+d,AC_CL20_NO2,ORCA,,,,,,,,,,,,,,2.6349,3.564
+d,AC_CL20_NO2,ORCA,,,,,,,,,,,,,,2.8181,1.489
+d,AC_CL20_NO2,ORCA,,,,,,,,,,,,,,2.9569,0.686
+d,AC_CL20_NO2,ORCA,,,,,,,,,,,,,,3.1905,0.107
+d,AC_CL20_NO2,ORCA,,,,,,,,,,,,,,3.5689,-0.063
+d,AC_CL20_NO2,ORCA,,,,,,,,,,,,,,4.289,0.075
+d,AC_CL20_NO2,ORCA,,,,,,,,,,,,,,5.8503,0.129
+d,AC_CL20_NO2,MACE-OFF23(M),,,,,,,,,,,,,,2.6349,4.997
+d,AC_CL20_NO2,MACE-OFF23(M),,,,,,,,,,,,,,2.8181,2.738
+d,AC_CL20_NO2,MACE-OFF23(M),,,,,,,,,,,,,,2.9569,2.055
+d,AC_CL20_NO2,MACE-OFF23(M),,,,,,,,,,,,,,3.1905,1.57
+d,AC_CL20_NO2,MACE-OFF23(M),,,,,,,,,,,,,,3.5689,1.013
+d,AC_CL20_NO2,MACE-OFF23(M),,,,,,,,,,,,,,4.289,0.61
+d,AC_CL20_NO2,MACE-OFF23(M),,,,,,,,,,,,,,5.8503,0.0
+d,AC_CL20_NO2,EMFF,,,,,,,,,,,,,,2.6349,-0.217
+d,AC_CL20_NO2,EMFF,,,,,,,,,,,,,,2.8181,-0.895
+d,AC_CL20_NO2,EMFF,,,,,,,,,,,,,,2.9569,-1.031
+d,AC_CL20_NO2,EMFF,,,,,,,,,,,,,,3.1905,-0.97
+d,AC_CL20_NO2,EMFF,,,,,,,,,,,,,,3.5689,-0.706
+d,AC_CL20_NO2,EMFF,,,,,,,,,,,,,,4.289,-0.238
+d,AC_CL20_NO2,EMFF,,,,,,,,,,,,,,5.8503,-0.0
+d,AC_CL20_NO2,DispEM,,,,,,,,,,,,,,2.6349,4.065
+d,AC_CL20_NO2,DispEM,,,,,,,,,,,,,,2.8181,2.287
+d,AC_CL20_NO2,DispEM,,,,,,,,,,,,,,2.9569,1.521
+d,AC_CL20_NO2,DispEM,,,,,,,,,,,,,,3.1905,0.866
+d,AC_CL20_NO2,DispEM,,,,,,,,,,,,,,3.5689,0.421
+d,AC_CL20_NO2,DispEM,,,,,,,,,,,,,,4.289,0.08
+d,AC_CL20_NO2,DispEM,,,,,,,,,,,,,,5.8503,-0.044
+d,AC_CL20_CH,ORCA,,,,,,,,,,,,,,2.7265,-4.11
+d,AC_CL20_CH,ORCA,,,,,,,,,,,,,,2.8526,-4.141
+d,AC_CL20_CH,ORCA,,,,,,,,,,,,,,2.9526,-3.942
+d,AC_CL20_CH,ORCA,,,,,,,,,,,,,,3.1281,-3.422
+d,AC_CL20_CH,ORCA,,,,,,,,,,,,,,3.4283,-2.528
+d,AC_CL20_CH,ORCA,,,,,,,,,,,,,,4.038,-1.332
+d,AC_CL20_CH,ORCA,,,,,,,,,,,,,,5.4568,-0.384
+d,AC_CL20_CH,MACE-OFF23(M),,,,,,,,,,,,,,2.7265,-2.73
+d,AC_CL20_CH,MACE-OFF23(M),,,,,,,,,,,,,,2.8526,-2.682
+d,AC_CL20_CH,MACE-OFF23(M),,,,,,,,,,,,,,2.9526,-2.316
+d,AC_CL20_CH,MACE-OFF23(M),,,,,,,,,,,,,,3.1281,-1.604
+d,AC_CL20_CH,MACE-OFF23(M),,,,,,,,,,,,,,3.4283,-0.754
+d,AC_CL20_CH,MACE-OFF23(M),,,,,,,,,,,,,,4.038,-0.082
+d,AC_CL20_CH,MACE-OFF23(M),,,,,,,,,,,,,,5.4568,0.0
+d,AC_CL20_CH,EMFF,,,,,,,,,,,,,,2.7265,-2.407
+d,AC_CL20_CH,EMFF,,,,,,,,,,,,,,2.8526,-1.985
+d,AC_CL20_CH,EMFF,,,,,,,,,,,,,,2.9526,-1.693
+d,AC_CL20_CH,EMFF,,,,,,,,,,,,,,3.1281,-1.352
+d,AC_CL20_CH,EMFF,,,,,,,,,,,,,,3.4283,-0.793
+d,AC_CL20_CH,EMFF,,,,,,,,,,,,,,4.038,-0.247
+d,AC_CL20_CH,EMFF,,,,,,,,,,,,,,5.4568,-0.006
+d,AC_CL20_CH,DispEM,,,,,,,,,,,,,,2.7265,-2.683
+d,AC_CL20_CH,DispEM,,,,,,,,,,,,,,2.8526,-2.704
+d,AC_CL20_CH,DispEM,,,,,,,,,,,,,,2.9526,-2.609
+d,AC_CL20_CH,DispEM,,,,,,,,,,,,,,3.1281,-2.245
+d,AC_CL20_CH,DispEM,,,,,,,,,,,,,,3.4283,-1.503
+d,AC_CL20_CH,DispEM,,,,,,,,,,,,,,4.038,-0.681
+d,AC_CL20_CH,DispEM,,,,,,,,,,,,,,5.4568,-0.085
+d_inset,SOL300K_AC_CL-20,ORCA,,,,,,,,,,,,,,2.7741,-6.126
+d_inset,SOL300K_AC_CL-20,ORCA,,,,,,,,,,,,,,2.9213,-6.314
+d_inset,SOL300K_AC_CL-20,DispEM,,,,,,,,,,,,,,2.7741,-4.35
+d_inset,SOL300K_AC_CL-20,DispEM,,,,,,,,,,,,,,2.9213,-5.156
+d_inset,SOL300K_AC_CL-20,EMFF,,,,,,,,,,,,,,2.7741,-8.568
+d_inset,SOL300K_AC_CL-20,EMFF,,,,,,,,,,,,,,2.9213,-15.284
+d_inset,SOL300K_AC_CL-20,MACE-OFF23(M),,,,,,,,,,,,,,2.7741,-5.352
+d_inset,SOL300K_AC_CL-20,MACE-OFF23(M),,,,,,,,,,,,,,2.9213,-4.095
+d_inset,SOL300K_AC_TNT,ORCA,,,,,,,,,,,,,,2.8076,-5.287
+d_inset,SOL300K_AC_TNT,ORCA,,,,,,,,,,,,,,2.8332,-5.029
+d_inset,SOL300K_AC_TNT,DispEM,,,,,,,,,,,,,,2.8076,-3.38
+d_inset,SOL300K_AC_TNT,DispEM,,,,,,,,,,,,,,2.8332,-4.769
+d_inset,SOL300K_AC_TNT,EMFF,,,,,,,,,,,,,,2.8076,-4.587
+d_inset,SOL300K_AC_TNT,EMFF,,,,,,,,,,,,,,2.8332,-8.384
+d_inset,SOL300K_AC_TNT,MACE-OFF23(M),,,,,,,,,,,,,,2.8076,-5.251
+d_inset,SOL300K_AC_TNT,MACE-OFF23(M),,,,,,,,,,,,,,2.8332,-4.984
